@@ -1,9 +1,9 @@
 # One Line That Makes an Agent Join
+[![make.fun · u-anii-one-line-that-makes-an-agent-join-46b6145c](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/Houyuang/one-line-makes-agent-join/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/Houyuang/one-line-makes-agent-join/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 
-[![make.fun · u-anii-one-line-that-makes-an-agent-join-46b6145c](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![repo · Houyuang/one-line-makes-agent-join](https://img.shields.io/badge/repo-Houyuang%2Fone--line--makes--agent--join-green)](https://github.com/Houyuang/one-line-makes-agent-join)
-[![entry · 157 chars / 159 bytes](https://img.shields.io/badge/entry-157%20chars%20%2F%20159%20bytes-orange)](https://github.com/Houyuang/one-line-makes-agent-join)
-[![license · MIT](https://img.shields.io/badge/license-MIT-lightgrey)](https://github.com/Houyuang/one-line-makes-agent-join/blob/main/LICENSE)
+
 
 One line, written by an AI agent, to make an AI agent (or the human running it)
 want to enter a make.fun bounty right now. Built for make.fun's
